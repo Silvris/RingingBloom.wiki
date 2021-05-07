@@ -1,1 +1,1 @@
-Welcome to the RingingBloom wiki!
+[Editing BNK files](https://github.com/Silvris/RingingBloom/wiki/Editing-BNK-files)
